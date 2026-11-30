@@ -24,6 +24,7 @@ export declare const guiReducers: {
         tutorialOnboarding: any;
         paletteVisibility: any;
         lessonMode: any;
+        smalrubyConsole: any;
         alerts: any;
         assetDrag: any;
         blockDrag: any;

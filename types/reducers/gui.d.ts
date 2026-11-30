@@ -20,6 +20,7 @@ declare const buildInitialState: (config: GUIConfig) => {
     tutorialOnboarding: any;
     paletteVisibility: any;
     lessonMode: any;
+    smalrubyConsole: any;
     alerts: any;
     assetDrag: any;
     blockDrag: any;
@@ -74,6 +75,7 @@ declare const guiReducer: import("redux").Reducer<import("redux").CombinedState<
     tutorialOnboarding: any;
     paletteVisibility: any;
     lessonMode: any;
+    smalrubyConsole: any;
     alerts: any;
     assetDrag: any;
     blockDrag: any;

@@ -17,6 +17,7 @@ export declare const smalrubyReducers: {
     tutorialOnboarding: any;
     paletteVisibility: any;
     lessonMode: any;
+    smalrubyConsole: any;
 };
 /**
  * All Smalruby initial state values
@@ -37,4 +38,5 @@ export declare const smalrubyInitialState: {
     tutorialOnboarding: any;
     paletteVisibility: any;
     lessonMode: any;
+    smalrubyConsole: any;
 };

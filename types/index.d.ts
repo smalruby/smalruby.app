@@ -23,6 +23,7 @@ export declare const guiInitialState: {
     tutorialOnboarding: any;
     paletteVisibility: any;
     lessonMode: any;
+    smalrubyConsole: any;
     alerts: any;
     assetDrag: any;
     blockDrag: any;
